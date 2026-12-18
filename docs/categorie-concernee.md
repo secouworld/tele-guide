@@ -1,12 +1,12 @@
 # Nouvelles catégories — Télé
 
-Projet logiciel de guide des programmes et contenus télévisés.
+Organisateur local pour préparer une grille de programmes saisie manuellement.
 
 **Catégorie :** Logiciel  
-**Couverture :** Programmes, chaînes et replay
+**Couverture :** Planification personnelle, tri et export CSV
 
-## Pistes prévues
+## Outil disponible
 
-- Guide, recherche et favoris
+- `examples/grille-tv/` : saisie manuelle des émissions, tri chronologique et export CSV local.
 
-Ce dépôt contient un squelette de démarrage. Les pistes ci-dessus ne sont pas des fonctionnalités implémentées.
+Le prototype ne récupère pas les grilles, descriptions, logos ou flux des chaînes. La mémoire de la page est temporaire; les horaires, sources et droits doivent être vérifiés par la personne qui les saisit. Voir [`GUIDE-GRILLE-TV.md`](GUIDE-GRILLE-TV.md).

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Organisateur local et gratuit d'une grille TV personnelle.">
+    <title>Ma grille TV — organisateur hors ligne</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main>
+      <header class="intro">
+        <p class="eyebrow">Outil local · gratuit · sans compte</p>
+        <h1>Ma grille TV</h1>
+        <p>Organisez les programmes que vous avez choisis. Cette page ne fournit aucun guide TV, flux vidéo ou contenu de chaîne.</p>
+      </header>
+
+      <section aria-labelledby="add-heading" class="panel">
+        <h2 id="add-heading">Ajouter un programme</h2>
+        <form id="program-form">
+          <label>Date
+            <input name="date" type="date" required>
+          </label>
+          <label>Début
+            <input name="start" type="time" required>
+          </label>
+          <label>Fin
+            <input name="end" type="time" required>
+          </label>
+          <label>Chaîne
+            <input name="channel" maxlength="80" autocomplete="off" required>
+          </label>
+          <label class="wide">Titre du programme
+            <input name="title" maxlength="160" autocomplete="off" required>
+          </label>
+          <button type="submit">Ajouter à ma grille</button>
+        </form>
+      </section>
+
+      <section aria-labelledby="schedule-heading" class="panel">
+        <div class="section-heading">
+          <h2 id="schedule-heading">Ma programmation</h2>
+          <button id="export-csv" type="button" class="secondary" disabled>Exporter en CSV</button>
+        </div>
+        <p id="status" role="status" aria-live="polite"></p>
+        <ol id="program-list" class="program-list"></ol>
+      </section>
+
+      <footer>
+        <p>Les données restent en mémoire dans cette page et disparaissent à sa fermeture. L’export crée un fichier CSV local. Vérifiez les horaires et les droits de tout contenu que vous consultez.</p>
+      </footer>
+    </main>
+    <script src="../../src/planner.js"></script>
+    <script src="../../src/app.js"></script>
+  </body>
+</html>

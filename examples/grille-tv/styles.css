@@ -1,0 +1,91 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #172033;
+  background: #f3f6fa;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+main {
+  width: min(900px, calc(100% - 2rem));
+  margin: 2rem auto;
+}
+
+.intro { margin-bottom: 1.5rem; }
+.eyebrow { color: #4a5d7a; font-weight: 700; }
+h1 { margin: 0; font-size: clamp(2rem, 5vw, 3rem); }
+h2 { margin-top: 0; }
+
+.panel {
+  padding: 1.25rem;
+  margin: 1rem 0;
+  background: #fff;
+  border: 1px solid #d5deeb;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #1720330b;
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+label { display: grid; gap: .35rem; font-weight: 650; }
+input {
+  width: 100%;
+  min-height: 2.7rem;
+  padding: .5rem;
+  border: 1px solid #8a9ab1;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.wide { grid-column: span 2; }
+button {
+  min-height: 2.7rem;
+  padding: .55rem .85rem;
+  border: 0;
+  border-radius: 6px;
+  color: #fff;
+  background: #1457a6;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:focus-visible, input:focus-visible { outline: 3px solid #f1a82d; outline-offset: 2px; }
+button:disabled { cursor: not-allowed; opacity: .5; }
+.secondary { color: #174b84; background: #e7f0fb; }
+.section-heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.section-heading h2 { margin-bottom: 0; }
+#status { min-height: 1.5em; color: #234b36; }
+.program-list { display: grid; gap: .7rem; padding: 0; list-style: none; }
+.program {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .8rem;
+  border: 1px solid #d5deeb;
+  border-radius: 8px;
+}
+.program h3, .program p { margin: 0; }
+.program p, .empty-state, footer { color: #53627a; }
+.remove-button { color: #8a1f2c; background: #fff0f1; }
+footer { margin: 1.5rem 0; font-size: .95rem; }
+
+@media (max-width: 650px) {
+  main { width: min(100% - 1rem, 900px); margin: 1rem auto; }
+  form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wide { grid-column: span 2; }
+}
+
+@media (max-width: 420px) {
+  .section-heading, .program { align-items: stretch; flex-direction: column; }
+  .program button { align-self: flex-start; }
+}
